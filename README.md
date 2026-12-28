@@ -1,73 +1,36 @@
-Name: Pranav Magdum
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Title: Software Developer | Full-Stack & Frontend (React.js, TypeScript, Python)
+## Getting Started
 
-Location: Sangli, Maharashtra, India
+First, run the development server:
 
-Email: pranavmagdum1100@gmail.com
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-Phone: +91 9850969924
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-GitHub: https://github.com/pranavm1126
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-LinkedIn: https://www.linkedin.com/in/pranav-magdum11/
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-Professional summary:
-Final-year B.Tech Computer Engineering student with hands-on experience building full-stack web applications using React.js, TypeScript, JavaScript and Python (FastAPI). Comfortable with REST API integration, Git/GitHub workflows and debugging. Daily user of AI tools for development, content and design, with strong attention to detail from design and media work, and clear written communication in English, Marathi and Hindi. Seeking a remote, ad hoc contract role evaluating and improving AI-generated code, documents and artifacts.
+## Learn More
 
-Technical skills:
+To learn more about Next.js, take a look at the following resources:
 
-Languages: Python, JavaScript, TypeScript, SQL, HTML, CSS
-Frontend: React.js, Tailwind CSS, responsive UI design
-Backend and APIs: FastAPI (exposure), REST API integration
-Data and ML: ML fundamentals, NumPy, Pandas, Google Looker Studio
-Tools: Git, GitHub, VS Code, Claude, Canva, CapCut, Midjourney
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-Projects:
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-1. PhishGuard AI: AI-Based Phishing Detection Platform (academic team project)
-React.js, Python, FastAPI, ML
+## Deploy on Vercel
 
-Built the React.js frontend: screens for submitting suspicious content and displaying detection results.
-Aligned the UI with teammates' Python/FastAPI/ML services through REST API integration.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-2. AI-Powered Pediatric Healthcare Platform (academic project)
-React.js, TypeScript, Tailwind CSS, Python, AI/ML
-
-Designed and developed the UI and user flows for a pediatric healthcare platform with AI-assisted features.
-Built reusable, responsive components using TypeScript and Tailwind CSS.
-
-3. Magdum Children's Clinic Website
-JavaScript | github.com/pranavmagdum/magdumchildrensclinic.com
-
-Developed a public website for a children's clinic and published the source on GitHub.
-Focused on clear information layout and mobile-friendly access for patients' families.
-
-4. QR Menu Ordering
-JavaScript | github.com/pranavmagdum/qr-menu-ordering
-
-Built a JavaScript web app that lets customers open a menu via QR code and place orders from their phone.
-
-5. Pocket Tracker & Pocket Tracker Login
-CSS, JavaScript | github.com/pranavmagdum/pocket-tracker
-
-Created a personal tracking app interface and a separate login/authentication screen, with a clean, responsive layout.
-
-Leadership and additional experience:
-
-Media Head, Walchand Institute of Technology, Solapur
-
-Lead media and publicity: social media content, print/promotional design and video editing for college events.
-Produce bilingual content (English and Marathi, including Devanagari script) under tight event deadlines.
-
-Freelance Content Creator and Video Editor
-
-Deliver social media creatives, promotional designs and edited videos using Canva, CapCut and Midjourney.
-
-Education:
-
-B.Tech, Computer Engineering: Walchand Institute of Technology, Solapur, 2023–2027 (expected). CGPA 8.33/10, no active backlogs.
-HSC (Science): Rajput Jr. College of Science, Sangli, 2021–2023
-SSC: City High School, Sangli, 2021
-
-Spoken languages: English, Hindi, Marathi
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
