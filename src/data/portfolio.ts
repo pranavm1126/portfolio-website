@@ -50,6 +50,15 @@ export const portfolioData = {
       year: "2026",
     },
     {
+      title: "Estate India - Real Estate Platform",
+      description:
+       "Full-stack real estate platform for buying and renting properties across India, featuring advanced search filters, property listings, saved properties, viewing appointments, secure authentication, and user dashboards.",
+      tech: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT"],
+      github: "https://github.com/pranavm1126/Real-state-Platform",
+      live: "https://frontend-q3ev.vercel.app/",
+      year: "2026",
+    },
+    {
       title: "Dr. Magdum Children's Clinic",
       description:
         "Responsive pediatric healthcare website for a Sangli clinic, featuring detailed services, doctor information, facilities, gallery, FAQs, contact channels, and a secure inquiry API.",
