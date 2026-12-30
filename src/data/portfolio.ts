@@ -90,9 +90,9 @@ export const portfolioData = {
     {
       role: "Full Stack Development Intern",
       company: "Sapphire IQ",
-      period: "15 Dec 2026 – Present",
+      period: "15 Dec 2026 – Present (6-month program)",
       description:
-        "As part of this six-month internship, I’m building Estate India to help people find properties and book viewings.",
+        "Building Estate India, a web app for finding properties and scheduling viewings.",
       highlights: [
         "Built search filters and a dashboard in React and TypeScript so users can save listings and manage viewing appointments.",
         "Developed REST APIs with Node.js, Express, and MongoDB to handle property listings, user authentication, and bookings.",
