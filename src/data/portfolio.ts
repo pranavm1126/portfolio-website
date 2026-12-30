@@ -89,15 +89,16 @@ export const portfolioData = {
   experience: [
     {
       role: "Full Stack Development Intern",
-      company: "Sapphire IQ",
-      period: "15 Dec 2026 – Present (6-month program)",
-      description:
-        "Building Estate India, a web app for finding properties and scheduling viewings.",
-      highlights: [
-        "Built search filters and a dashboard in React and TypeScript so users can save listings and manage viewing appointments.",
-        "Developed REST APIs with Node.js, Express, and MongoDB to handle property listings, user authentication, and bookings.",
-      ],
-    },
+  company: "Sapphire IQ",
+  period: "15 Dec 2026 – Present (6-month program)",
+  description:
+    "Gaining hands-on experience in full-stack web development through practical projects and industry mentorship.",
+  highlights: [
+    "Developing responsive web applications using React.js, JavaScript, HTML, and CSS.",
+    "Building RESTful APIs and managing databases using Node.js, Express.js, and MongoDB.",
+    "Working with Git, API integration, debugging, and modern software development practices.",
+  ],
+},
     {
       role: "Media Head",
       company: "Walchand Institute of Technology, Solapur",
